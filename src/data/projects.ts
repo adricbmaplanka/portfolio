@@ -1,22 +1,25 @@
-export const PROJECT_PLACEHOLDERS = [
-  {
-    title: "E-Commerce Platform",
+export const FEATURED_PROJECT = {
+  title: "Autocater",
+  status: "Beta",
+  company: "Sentinaltech",
+  role: "Founder & Sole Developer",
+  description:
+    "Job applications ask for the same details over and over. I built a Chrome extension that fills those forms in one click and keeps applications, interviews, and offers in one tracker.",
+  link: {
+    label: "Visit Autocater",
+    href: "https://autocater.app/",
+  },
+  demo: {
+    src: "/projects/autocater/autocater-autofill-demo.webm",
+    type: "video/webm",
+    poster: "/projects/autocater/autocater-autofill-before-after.png",
+    label:
+      "Autocater demo: the Chrome extension autofills a job application form in one click (22 seconds)",
+  },
+  build: {
+    heading: "How I built it",
     description:
-      "A full-stack e-commerce platform with user authentication, product catalog, cart functionality, and payment processing.",
-    tags: ["React", "Node.js", "PostgreSQL", "Stripe API"],
-    image: "/images/projects/project1.jpg",
+      "I built form adapters to handle different job application layouts. Autocater fills forms from a profile stored on the user’s device, so core autofill works offline.",
   },
-  {
-    title: "Customer Support Chatbot",
-    description: "A Chatbot for supporting business customers FAQ's .",
-    tags: ["Python", "Flask", "Django"],
-    image: "/images/projects/project2.jpg",
-  },
-  {
-    title: "Pomodoro App",
-    description:
-      "A React Native app for managing your time using the Pomodoro Technique.",
-    tags: ["React Native", "Redux", "REST API", "Biometrics"],
-    image: "/images/projects/project3.jpg",
-  },
-];
+  tags: ["Manifest V3", "JavaScript", "Cloudflare Workers"],
+};
